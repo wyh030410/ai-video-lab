@@ -1,0 +1,20 @@
+subject_definitions:
+<Subject 1> is the woman in <Picture 1>, about 25 years old, with a long oval face, slightly upturned dark brown eyes, long softly arched brows, center-parted dark brown-black wavy hair past her shoulders, small silver stud earrings, an open oatmeal-beige knit cardigan over a plain white crew-neck t-shirt, light-blue straight jeans, white canvas sneakers and a thin silver bracelet on her right wrist.
+<Subject 2> is the night city rooftop terrace in <Picture 1>, with a low railing and blurred warm amber and blue-purple city lights.
+
+summary:
+[reference generation] <Subject 1> films a casual handheld selfie on <Subject 2>, playing with the wind, turning to show the view and laughing at herself, in one continuous shot.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - her face, hair, cardigan, t-shirt, jeans, earrings and bracelet stay exactly the same.
+<Subject 2> (appears in [Shot 1]): fully_preserved - the terrace, railing and city lights are retained.
+
+detailed_description:
+The target video is photorealistic candid smartphone selfie footage at night, with natural skin texture, soft warm light on the face and slight handheld sway.
+[Shot 1] <Subject 1> holds the phone at arm's length with her left arm, slightly above eye level, with <Subject 2> behind her. From 0 to 2 seconds she looks into the lens with a small relaxed smile and blinks naturally while a light breeze moves the loose strands around her face. From 2 to 4 seconds a stronger gust blows her hair across her mouth; she squints, scrunches her nose and brushes it behind her ear with her right hand, the silver bracelet catching the light. From 4 to 7 seconds she turns her body slowly to the side and the phone moves with her, revealing more of the glowing skyline; she glances out at the city, her profile softly lit, and takes a calm breath. From 7 to 9 seconds she looks back into the lens, realizes her hair is a mess again and breaks into a genuine quiet laugh, her eyes narrowing and her shoulders lifting. From 9 to 10 seconds she settles, tilts her head and holds a warm smile. She does not speak. Her face stays consistent from every angle, and her hands keep five natural fingers. No other people, subtitles, logos or readable text appear.
+
+overall_soundscape:
+Soft rooftop wind, distant city traffic, a faint rustle of knit fabric and her quiet natural laugh near the end.
+
+non_diegetic_music:
+N/A

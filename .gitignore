@@ -1,0 +1,13 @@
+# 密钥和配置
+config.json
+config.toml
+.env
+*.key
+# 生成记录（含临时下载链接）
+runs/
+bill.md
+*.run.json
+# 别人的原视频和打包文件
+source.mp4
+*.zip
+__pycache__/

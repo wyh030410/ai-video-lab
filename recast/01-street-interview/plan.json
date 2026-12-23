@@ -1,0 +1,395 @@
+{
+ "language": "zh",
+ "video": "../source.mp4",
+ "task": "把街头采访里的男主持人和女嘉宾整体换成两位原创角色。",
+ "preserve": "保留原声、手持手机晃动、闪光灯直打的夜景质感、所有切点、话筒、路人和背景。",
+ "cast": {
+  "A": {
+   "from": "穿雾蓝色连帽卫衣、黑色渐变短发、手持话筒的男主持人",
+   "to": "，换成男1：约28岁白人，棕色短卷发，短络腮胡，灰绿色眼睛，肩宽臂粗的健身体格，修身灰T恤外敞穿墨绿色短袖衬衫。上排为全身三视图，下排为正脸、45度、侧脸",
+   "image": "../cast_A.jpg"
+  },
+  "B": {
+   "from": "穿棕色印字背心、黑色长发的女嘉宾",
+   "to": "，换成女1：约25岁东亚女性，中分深棕黑色波浪长发过肩，银色小耳钉，修身白色短袖T恤扎进高腰浅蓝牛仔裤，细棕色皮带，右腕细银手链。上排为全身三视图，下排为正脸、45度、侧脸。下排头像里的米色开衫不要，服装只以上排为准",
+   "image": "../cast_B.jpg"
+  }
+ },
+ "notes": "原片无烧录字幕。A 原片卫衣长袖换成短袖衬衫后露出小臂；A 颈间的狗牌项链是台词道具，必须保留并保持可见。B 的印字背心整体换成纯白T恤，不保留任何文字。背景路人、举手机的手、路牌和车灯全部不变。说话人是根据画面口型和对话逻辑推定的，未逐句听辨，执行前请对照原声核实；14.1–18.6 秒那句可能有画外人声。",
+ "shots": [
+  {
+   "start": 0,
+   "end": 55,
+   "main": [
+    "A",
+    "B"
+   ],
+   "candidate": [],
+   "anchors": [
+    0,
+    20,
+    40,
+    54
+   ],
+   "action": "手持近景，粉紫色灯光扫过。A 在画右低头凑近 B，右手举话筒到两人之间，第0帧问“Are you single here?”；B 在画左抬眼微笑，第22帧对着话筒答“Yeah, I'm single.”，第43帧闭唇笑着看他。",
+   "risk": "两人脸贴得近，A 的侧脸被镜头边缘切掉一部分",
+   "qc": "A 是棕色卷发络腮胡，B 是白T恤，脸没有互相融合"
+  },
+  {
+   "start": 55,
+   "end": 166,
+   "main": [
+    "A",
+    "B"
+   ],
+   "candidate": [],
+   "anchors": [
+    55,
+    75,
+    110,
+    140,
+    165
+   ],
+   "action": "硬切到更近的仰拍。A 转脸看向镜头外，张嘴兴奋地喊“Get this on camera”，左臂横过画面伸向镜头方向遮住 B 的下半身；随后收回手臂，低头笑着靠向 B，B 仰头大笑。约第155帧 B 说“What's up?”。",
+   "risk": "A 的手臂大面积横过画面遮挡 B",
+   "qc": "横过画面的是裸露的粗壮小臂和墨绿短袖，不是蓝色卫衣袖；手臂移开后 B 的白T恤完整"
+  },
+  {
+   "start": 166,
+   "end": 485,
+   "main": [
+    "A",
+    "B"
+   ],
+   "candidate": [],
+   "anchors": [
+    166,
+    215,
+    258,
+    300,
+    330,
+    378,
+    410,
+    450,
+    484
+   ],
+   "action": "硬切到街口，背景有路牌、红色车灯和紫色霓虹。A 在画右俯身贴近 B，右手握话筒举在 B 胸前；B 捂嘴笑，随后歪头看他。第215帧 B 说“You gonna ask me out right now?”，A 低头笑着支吾“Oh, uh...”，B 第294帧说“I mean if you are. What's up?”。镜头左右晃动，B 多次单独入画。第352帧 A 说“I like your eyes.”，第383帧 B 仰头靠向他说“I like your lips.”，第410帧起两人对笑，A 竖起食指示意，路人和举手机的手从左侧入画。",
+   "risk": "镜头大幅晃动，A 多次只剩后脑或肩膀；左侧有路人和举手机的手",
+   "qc": "A 出画再入画后仍是同一张脸和同一件衬衫；路人和手机没有被换脸"
+  },
+  {
+   "start": 485,
+   "end": 617,
+   "main": [
+    "A",
+    "B"
+   ],
+   "candidate": [],
+   "anchors": [
+    485,
+    520,
+    558,
+    580,
+    616
+   ],
+   "action": "硬切，背景是亮着窗的公寓楼。A 与 B 脸贴脸一起转向镜头，A 咧嘴笑，B 张嘴惊讶地笑。随后镜头晃向一侧。第563帧 A 说“Ma'am.”，第579帧 B 答“Yeah, what's up?”，第600帧 A 说“I like you.”。",
+   "risk": "脸贴脸时两张脸容易互相污染",
+   "qc": "两人五官各自清楚，肤色和发型不串"
+  },
+  {
+   "start": 617,
+   "end": 645,
+   "main": [
+    "B"
+   ],
+   "candidate": [
+    "A"
+   ],
+   "anchors": [
+    617,
+    630,
+    644
+   ],
+   "action": "硬切到 B 的单人侧脸近景，她面向画右微笑，第620帧开口说“I like you, yeah.”。",
+   "risk": "B 是侧脸，只有一秒",
+   "qc": "侧脸轮廓和中分波浪长发与定妆照侧面一致"
+  },
+  {
+   "start": 645,
+   "end": 740,
+   "main": [
+    "A",
+    "B"
+   ],
+   "candidate": [],
+   "anchors": [
+    645,
+    676,
+    700,
+    720,
+    739
+   ],
+   "action": "硬切回双人近景。B 仰头笑着说“I like your chain.”到第676帧；A 低头，左手捏起颈间的狗牌项链给她看，右手仍握话筒，第694帧说“Thank you. What's up? It's a dog tag.”，B 低头看狗牌，两人靠得很近。",
+   "risk": "A 的手、话筒和狗牌挤在两人之间",
+   "qc": "狗牌项链始终在 A 颈间可见；A 的手是五指，袖口是墨绿短袖"
+  },
+  {
+   "start": 740,
+   "end": 890,
+   "main": [
+    "A",
+    "B"
+   ],
+   "candidate": [],
+   "anchors": [
+    740,
+    770,
+    800,
+    840,
+    870,
+    889
+   ],
+   "action": "硬切。A 的手臂横过画面下方搭向 B，B 第744帧笑着说“They're pulling me away.”，仰头大笑并向后靠；A 低头凑近她，两人额头相抵地笑。约第840帧镜头晃到一盏刺眼的路灯产生光晕，随后两人再次入画，B 对着话筒笑，画面在两人笑着时结束。",
+   "risk": "手臂横挡、强光晕和快速晃动",
+   "qc": "光晕过后两人身份和服装不变；结尾帧 B 的脸清楚"
+  }
+ ],
+ "edges": [
+  {
+   "start": 617,
+   "end": 645,
+   "role": "A",
+   "visible": "画面右缘偶尔露出的肩膀或话筒手",
+   "instruction": "若入画，换成墨绿短袖和裸露小臂，不补脸"
+  },
+  {
+   "start": 270,
+   "end": 300,
+   "role": "KEEP",
+   "visible": "B 身后戴帽子的路人",
+   "instruction": "保持原样"
+  },
+  {
+   "start": 255,
+   "end": 440,
+   "role": "KEEP",
+   "visible": "画面左下举着手机的手",
+   "instruction": "保持原样"
+  },
+  {
+   "start": 400,
+   "end": 450,
+   "role": "KEEP",
+   "visible": "身后戴眼镜的大胡子男子和金发女子",
+   "instruction": "保持原样"
+  }
+ ],
+ "dialogue": [
+  {
+   "start": 0,
+   "end": 21,
+   "speaker": "A",
+   "line": "Are you single here?",
+   "listeners": "B 微笑闭唇",
+   "tolerance_ms": 120
+  },
+  {
+   "start": 22,
+   "end": 43,
+   "speaker": "B",
+   "line": "Yeah, I'm single.",
+   "listeners": "A 闭唇笑",
+   "tolerance_ms": 120
+  },
+  {
+   "start": 55,
+   "end": 150,
+   "speaker": "A",
+   "line": "Get this on camera. Chill! Ma'am, all right.",
+   "listeners": "B 大笑不说话",
+   "tolerance_ms": 120
+  },
+  {
+   "start": 155,
+   "end": 165,
+   "speaker": "B",
+   "line": "What's up?",
+   "listeners": "A 低头笑",
+   "tolerance_ms": 120
+  },
+  {
+   "start": 169,
+   "end": 202,
+   "speaker": "A",
+   "line": "Okay, um...",
+   "listeners": "B 捂嘴笑",
+   "tolerance_ms": 120
+  },
+  {
+   "start": 215,
+   "end": 258,
+   "speaker": "B",
+   "line": "You gonna ask me out right now?",
+   "listeners": "A 低头笑不说话",
+   "tolerance_ms": 120
+  },
+  {
+   "start": 260,
+   "end": 289,
+   "speaker": "A",
+   "line": "Oh, uh...",
+   "listeners": "B 看着他笑",
+   "tolerance_ms": 120
+  },
+  {
+   "start": 294,
+   "end": 326,
+   "speaker": "B",
+   "line": "I mean if you are. What's up?",
+   "listeners": "A 闭唇",
+   "tolerance_ms": 120
+  },
+  {
+   "start": 352,
+   "end": 378,
+   "speaker": "A",
+   "line": "I like your eyes.",
+   "listeners": "B 微笑",
+   "tolerance_ms": 120
+  },
+  {
+   "start": 383,
+   "end": 410,
+   "speaker": "B",
+   "line": "I like your lips.",
+   "listeners": "A 笑",
+   "tolerance_ms": 120
+  },
+  {
+   "start": 424,
+   "end": 558,
+   "speaker": "A",
+   "line": "Okay. Oh, hold on, hold on, hold on. This is like the future wedding right now.",
+   "listeners": "B 大笑；此句说话人未听辨确认，可能含画外人声",
+   "tolerance_ms": 200
+  },
+  {
+   "start": 563,
+   "end": 571,
+   "speaker": "A",
+   "line": "Ma'am.",
+   "listeners": "B 看他",
+   "tolerance_ms": 120
+  },
+  {
+   "start": 579,
+   "end": 598,
+   "speaker": "B",
+   "line": "Yeah, what's up?",
+   "listeners": "A 闭唇",
+   "tolerance_ms": 120
+  },
+  {
+   "start": 600,
+   "end": 617,
+   "speaker": "A",
+   "line": "I like you.",
+   "listeners": "B 微笑",
+   "tolerance_ms": 120
+  },
+  {
+   "start": 620,
+   "end": 676,
+   "speaker": "B",
+   "line": "I like you, yeah. I like your chain.",
+   "listeners": "A 笑着低头",
+   "tolerance_ms": 120
+  },
+  {
+   "start": 694,
+   "end": 738,
+   "speaker": "A",
+   "line": "Thank you. What's up? It's a dog tag.",
+   "listeners": "B 低头看狗牌",
+   "tolerance_ms": 120
+  },
+  {
+   "start": 744,
+   "end": 770,
+   "speaker": "B",
+   "line": "They're pulling me away.",
+   "listeners": "A 笑",
+   "tolerance_ms": 120
+  }
+ ],
+ "segments": [
+  {
+   "input": [
+    0,
+    166
+   ],
+   "keep": [
+    0,
+    166
+   ],
+   "direction": "话筒始终在 A 右手。A 横过画面的手臂是裸露小臂。",
+   "join": "切在第166帧硬切点，无重叠"
+  },
+  {
+   "input": [
+    166,
+    335
+   ],
+   "keep": [
+    166,
+    325
+   ],
+   "direction": "话筒在 A 右手，举在 B 胸前。",
+   "join": "同一镜头内拆分，第325–335帧 B 说完话两人对视的静稳处，重叠10帧",
+   "actions": {
+    "S03": "街口夜景，A 在画右俯身贴近 B，右手握话筒举在 B 胸前；B 捂嘴笑后歪头看他。第215帧 B 说“You gonna ask me out right now?”，A 低头笑着支吾“Oh, uh...”，第294帧 B 说“I mean if you are. What's up?”，说完两人对视。镜头左右晃动，左下有举手机的手，保持不变。"
+   }
+  },
+  {
+   "input": [
+    325,
+    485
+   ],
+   "keep": [
+    325,
+    485
+   ],
+   "direction": "话筒在 A 右手。左侧路人和手机不换。",
+   "join": "承接上一段的对视姿态；尾部切在第485帧硬切点",
+   "actions": {
+    "S03": "承接两人对视。第352帧 A 说“I like your eyes.”，第383帧 B 仰头靠向他说“I like your lips.”，第410帧起两人对笑，A 竖起食指，身后有戴眼镜的大胡子男子和金发女子经过，左侧有举手机的手，全部保持不变。"
+   }
+  },
+  {
+   "input": [
+    485,
+    740
+   ],
+   "keep": [
+    485,
+    740
+   ],
+   "direction": "三个镜头按原切点硬切。狗牌项链在 A 颈间，A 用左手捏起，右手握话筒。",
+   "join": "首尾都在硬切点，无重叠"
+  },
+  {
+   "input": [
+    740,
+    890
+   ],
+   "keep": [
+    740,
+    890
+   ],
+   "direction": "A 的手臂横过画面时是裸露小臂和墨绿短袖。强光晕保留。",
+   "join": "首部在第740帧硬切点，原长到片尾"
+  }
+ ],
+ "test": "G04",
+ "reason": "这一段同时有脸贴脸、单人侧脸、三次硬切、口型来回切换和狗牌道具，最容易出错。重点看第558、630、700帧。"
+}
