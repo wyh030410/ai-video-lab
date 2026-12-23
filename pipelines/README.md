@@ -7,6 +7,7 @@
 | `make_candidates_kpop.py` | 出韩系候选图。每个候选一段外貌描述，套同一个拍摄模板 |
 | `make_candidates_west.py` | 出欧美女性候选图 |
 | `make_sheets.py` | 选定之后出定妆照：正脸、45 度、侧脸、全身三视图 |
+| `make_jianying_draft.py` | 后期：给成片加开头钩子文字和字幕，生成剪映草稿 |
 
 ## 流程
 
@@ -27,6 +28,22 @@ mmx video generate --model MiniMax-H3 \
 ```
 
 768P 每秒 $0.08，单条最长 15 秒。
+
+## 后期：自动生成剪映草稿
+
+用开源项目 [VectCutAPI](https://github.com/sun-guannan/VectCutAPI)（Apache-2.0）在本机生成剪映草稿，不上传任何文件。
+
+```bash
+python make_jianying_draft.py 成片.mp4 --hook "POV: your first time at a fancy cafe" --srt 字幕.srt
+```
+
+- 钩子文字：白字黑边加粗，放在画面上方，默认显示前 3.5 秒。
+- 字幕：读取 srt 文件，放在画面下方。
+- 草稿出现在剪映首页的草稿列表里，检查后手动点导出。导出这一步不是自动的。
+
+已验证：在剪映专业版 7.7.0 上能正常打开生成的草稿。
+
+踩过的坑：VectCutAPI 加字幕时如果不指定字体会报错（`font_type` 变量未赋值）。本机的副本里在 `pyJianYingDraft/script_file.py` 的 `if font:` 前面加了一行 `font_type = None` 修掉了。
 
 ## 说明
 
