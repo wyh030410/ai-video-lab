@@ -95,7 +95,7 @@ CHARACTERS = {
         top="She wears a fitted navy fine-knit crew-neck top with three-quarter sleeves. ",
         body="She is about 30, 170 cm, slim and elegant with natural adult proportions. High-waisted cream tailored trousers and tan leather loafers. ",
     ),
-    # 女4 已选好原图，定妆照还没生成
+    # 女4 的定妆照是用 MiniMax H3 图片模型做的（提示词相同），见 pipelines/README.md
     "女4": Character(
         key="f4", noun="the woman",
         look="long dark-brown hair in loose soft waves with a side part and no bangs, light natural makeup with a muted rose lip and tiny gold stud earrings",

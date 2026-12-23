@@ -1,0 +1,16 @@
+1
+00:00:01,200 --> 00:00:02,650
+I ordered a small coffee.
+
+2
+00:00:04,600 --> 00:00:06,000
+This is the small.
+
+3
+00:00:08,700 --> 00:00:09,900
+And that's the medium.
+
+4
+00:00:10,800 --> 00:00:12,650
+I'm scared to ask about the large.
+

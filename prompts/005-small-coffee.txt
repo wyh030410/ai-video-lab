@@ -1,0 +1,18 @@
+subject_definitions:
+<Subject 1> (S1) is the woman in <Picture 1> and <Picture 2>, about 23 years old, Korean, with a soft oval face, gentle almond eyes, straight natural brows, long dark-brown hair in loose soft waves with a side part and no bangs, tiny gold stud earrings, light natural makeup with a muted rose lip, wearing a fitted light-grey ribbed knit crew-neck top with long sleeves. She has a calm, dry, slightly amused female voice with an American accent.
+
+summary:
+[reference generation] In a small cafe, <Subject 1> films herself with a phone propped on the table and deadpans about the absurd cup sizes: her "small" coffee is the size of a thimble and the "medium" that arrives is as big as a bucket, in one continuous shot.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - her face, hair, earrings, makeup and grey knit top stay exactly the same as in <Picture 1> and <Picture 2>.
+
+detailed_description:
+The target video is photorealistic candid vertical smartphone footage filmed with the front camera of a phone leaning against something on a cafe table, at chest height, slightly tilted about three degrees. Soft daylight comes from a window on the left. Real skin texture with visible pores, a few flyaway hairs, no beauty filter, slight phone grain. The background is a quiet cafe with wooden tables, softly out of focus, a half-empty water glass and a tangled white charging cable on the table edge, no readable signs.
+[Shot 1] A static medium close-up frames <Subject 1> from the chest up, sitting at a small wooden table, centered but slightly low in the frame. At 00:00.000 she is already looking straight into the lens with a flat, unimpressed expression and says, <d>[English] I ordered a small coffee.</d> At 00:01.500 the phone briefly loses focus on her face, hunts for half a second, then locks back on. At 00:03.000 she raises her right hand into frame holding a comically tiny white ceramic cup, no bigger than a thimble, pinched between her thumb and index finger, holds it next to her face and says, <d>[English] This is the small.</d> At 00:06.000 an arm in a brown apron sleeve reaches in from the right edge and sets down an enormous white paper cup as big as a bucket on the table with a heavy thud that makes the phone shake slightly; the arm leaves. She turns her head slowly to look at the giant cup, then back to the lens, and says, <d>[English] And that's the medium.</d> At 00:10.000 she puts the tiny cup down, grips the giant cup with both hands and tries to lift it; it barely moves. She gives up, almost breaks into a laugh, presses her lips together, looks into the lens and says, <d>[English] I'm scared to ask about the large.</d> At 00:13.000 she picks the tiny cup up again, takes one small serious sip from it, and nods slowly at the camera as the shot ends. Her lip sync is accurate and her lips stay closed when she is not speaking. Her face stays consistent, hands keep five natural fingers, both cups are plain white with no logo, and no subtitles, logos or readable text appear.
+
+overall_soundscape:
+Close phone-microphone voice with slight room echo, a soft breath before the first line, quiet cafe murmur, an espresso machine hissing far behind, the heavy thud of the big cup landing on the wooden table, a small ceramic clink.
+
+non_diegetic_music:
+N/A
