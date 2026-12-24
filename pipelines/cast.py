@@ -58,6 +58,24 @@ CANDIDATE_SETS = {
             "w3": "a 30-year-old woman of French descent with chestnut-brown hair in a long soft bob with light face-framing layers, deep brown eyes, a refined oval face, elegant brows and a gentle full-lipped smile; wearing a fitted navy knit top and delicate gold earrings",
         },
     ),
+    # 制服系女性：西服两个（s1 s2）、空姐制服两个（a1 a2）
+    "uniform": CandidateSet(
+        label_prefix="uniform",
+        intro=("Vertical 9:16 candid photo, framed from mid-thigh up, taken by a colleague on a phone. "
+               "An original fictional person who does not resemble any real model, actress, singer or public figure: "),
+        style=(". She is an adult woman in her mid-to-late twenties, very attractive and alluring in a natural way, "
+               "with a slim waist and a curvy, fit, feminine figure that the well-tailored uniform flatters, "
+               "confident and poised, standing with one hand relaxed at her side, a soft knowing smile, looking into the lens. "
+               "Polished natural makeup. Real skin with visible fine texture and pores, tiny natural imperfections, "
+               "no heavy retouching, no beauty filter, no plastic doll look, no exaggerated proportions. "
+               "Tasteful and fully clothed, believable as a real working professional. Natural colors. " + _NO_TEXT),
+        looks={
+            "s1": "a 27-year-old East Asian woman with long glossy black hair in loose waves over one shoulder, almond eyes, defined brows and soft red lips; wearing a fitted charcoal-black tailored blazer nipped at the waist over a white silk V-neck camisole, a matching high-waisted pencil skirt, a thin gold necklace and small gold earrings; standing in a modern glass office lobby in soft daylight, softly out of focus behind",
+            "s2": "a 28-year-old woman of European descent with shoulder-length dark-blonde hair tucked behind one ear, grey-green eyes, high cheekbones and full natural lips; wearing a fitted navy pinstripe blazer nipped at the waist over a white silk V-neck blouse, matching high-waisted tailored trousers and a slim silver watch; standing in a modern glass office lobby in soft daylight, softly out of focus behind",
+            "a1": "a 26-year-old East Asian woman with black hair in a neat low chignon, bright almond eyes, soft straight brows and classic red lips; wearing a generic fitted navy flight attendant uniform: a tailored short-sleeved jacket nipped at the waist, a matching knee-length pencil skirt, a red silk neck scarf tied at the side and a small plain gold wing pin with no lettering; standing in a bright airport terminal by large windows, aircraft softly out of focus behind",
+            "a2": "a 27-year-old woman of European descent with auburn hair in a sleek low bun, blue eyes, light freckles and rose lips; wearing a generic fitted burgundy flight attendant uniform: a tailored jacket nipped at the waist, a matching knee-length pencil skirt, a cream silk neck scarf and a small plain gold wing pin with no lettering; standing in a bright airport terminal by large windows, aircraft softly out of focus behind",
+        },
+    ),
 }
 
 
@@ -95,11 +113,24 @@ CHARACTERS = {
         top="She wears a fitted navy fine-knit crew-neck top with three-quarter sleeves. ",
         body="She is about 30, 170 cm, slim and elegant with natural adult proportions. High-waisted cream tailored trousers and tan leather loafers. ",
     ),
-    # 女4 的定妆照是用 MiniMax H3 图片模型做的（提示词相同），见 pipelines/README.md
+    # 女4 的第一版定妆照是用 MiniMax H3 图片模型做的（提示词相同），后来换成 Seedream 版
     "女4": Character(
         key="f4", noun="the woman",
         look="long dark-brown hair in loose soft waves with a side part and no bangs, light natural makeup with a muted rose lip and tiny gold stud earrings",
         top="She wears a fitted light-grey ribbed knit crew-neck top with long sleeves. ",
         body="She is about 23, 166 cm, slim with natural proportions. High-waisted black straight trousers and white sneakers. ",
+    ),
+    # 女5（西服）和 女6（空姐）：制服系，身材比其他角色更丰满，必须写进全身描述
+    "女5": Character(
+        key="f5", noun="the woman",
+        look="long glossy black hair in loose waves with a side part and no bangs, polished makeup with soft red lips, small gold hoop earrings and a thin gold necklace",
+        top="She wears a fitted charcoal-black tailored blazer nipped at the waist over a white silk V-neck camisole. ",
+        body="She is about 27, 168 cm, with a slim waist and a curvy hourglass figure with a full bust, realistic adult proportions. Matching charcoal-black high-waisted knee-length pencil skirt, clean fabric, and black pointed-toe high heels. ",
+    ),
+    "女6": Character(
+        key="f6", noun="the woman",
+        look="black hair pulled back into a neat low chignon bun with no bangs, polished makeup with classic red lips",
+        top="She wears a generic fitted navy flight attendant uniform jacket with short sleeves and a notched collar, nipped at the waist, a red silk neck scarf tied at the side and a small plain gold wing pin with no lettering. ",
+        body="She is about 26, 168 cm, with a slim waist and a curvy hourglass figure with a full bust, realistic adult proportions. Matching navy knee-length pencil skirt, sheer skin-tone tights and black mid-heel pumps. ",
     ),
 }

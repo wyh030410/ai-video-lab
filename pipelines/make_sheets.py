@@ -47,16 +47,21 @@ def build_prompt(character, view):
     return framing + body + keep_identity + character.top + STUDIO
 
 
-def make_view(name, view, dry_run):
+def upload_references(name, dry_run):
+    """每个角色只上传一次参考图。几张图同时上传会互相串图，所以放在并行之前做。"""
+    if dry_run:
+        return ["<脸部特写>", "<原图>"]
     character = CHARACTERS[name]
     folder = seedream.CHARACTERS_DIR / name
-    if dry_run:
-        references = ["<脸部特写>", "<原图>"]
-    else:
-        references = [
-            seedream.upload_reference(folder / "sheets" / "ref_face.jpg", f"{character.key}/ref_face.jpg"),
-            seedream.upload_reference(folder / "ref.jpg", f"{character.key}/ref.jpg"),
-        ]
+    return [
+        seedream.upload_reference(folder / "sheets" / "ref_face.jpg", f"{character.key}/ref_face.jpg"),
+        seedream.upload_reference(folder / "ref.jpg", f"{character.key}/ref.jpg"),
+    ]
+
+
+def make_view(name, view, references, dry_run):
+    character = CHARACTERS[name]
+    folder = seedream.CHARACTERS_DIR / name
     seedream.generate(
         label=f"{character.key}-{view}-seedream-5.5",
         endpoint=seedream.IMAGE_TO_IMAGE,
@@ -75,8 +80,9 @@ def main():
     args = parser.parse_args()
 
     for name in args.names:
+        references = upload_references(name, args.dry_run)
         seedream.run_in_parallel(
-            [lambda view=view: make_view(name, view, args.dry_run) for view in VIEWS]
+            [lambda view=view: make_view(name, view, references, args.dry_run) for view in VIEWS]
         )
 
 
