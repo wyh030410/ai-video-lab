@@ -125,12 +125,12 @@ CHARACTERS = {
         key="f5", noun="the woman",
         look="long glossy black hair in loose waves with a side part and no bangs, polished makeup with soft red lips, small gold hoop earrings and a thin gold necklace",
         top="She wears a fitted charcoal-black tailored blazer nipped at the waist over a white silk V-neck camisole. ",
-        body="She is about 27, 168 cm, with a slim waist and a curvy hourglass figure with a full bust, realistic adult proportions. Matching charcoal-black high-waisted knee-length pencil skirt, clean fabric, and black pointed-toe high heels. ",
+        body="She is about 27, 168 cm, with a slim waist and a curvy hourglass figure. She has a clearly large, full, prominent bust (about a D cup) that visibly fills out and curves the front of the fitted jacket, obvious in the front view and especially in the side profile, exactly as in image 2. Realistic adult proportions, fully clothed. Matching charcoal-black high-waisted knee-length pencil skirt, clean fabric, and black pointed-toe high heels. ",
     ),
     "女6": Character(
         key="f6", noun="the woman",
         look="black hair pulled back into a neat low chignon bun with no bangs, polished makeup with classic red lips",
         top="She wears a generic fitted navy flight attendant uniform jacket with short sleeves and a notched collar, nipped at the waist, a red silk neck scarf tied at the side and a small plain gold wing pin with no lettering. ",
-        body="She is about 26, 168 cm, with a slim waist and a curvy hourglass figure with a full bust, realistic adult proportions. Matching navy knee-length pencil skirt, sheer skin-tone tights and black mid-heel pumps. ",
+        body="She is about 26, 168 cm, with a slim waist and a curvy hourglass figure. She has a clearly large, full, prominent bust (about a D cup) that visibly fills out and curves the front of the fitted jacket, obvious in the front view and especially in the side profile, exactly as in image 2. Realistic adult proportions, fully clothed. Matching navy knee-length pencil skirt, sheer skin-tone tights and black mid-heel pumps. ",
     ),
 }
