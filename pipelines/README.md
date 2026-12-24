@@ -50,7 +50,7 @@ python make_sheets.py 女2 男2      # 一次做多个
 
 ### 用 MiniMax 出定妆照（Seedream 没额度时的替代）
 
-女4 的定妆照是用 MiniMax H3 图片模型做的。提示词和上面完全一样（用 `--dry-run` 打印出来），两张参考图用 `--image` 传入：
+女4 的第一版定妆照是用 MiniMax H3 图片模型做的（后来换成了 Seedream 版）。提示词和上面完全一样（用 `--dry-run` 打印出来），两张参考图用 `--image` 传入：
 
 ```bash
 mmx image generate --model MiniMax-H3-Image \

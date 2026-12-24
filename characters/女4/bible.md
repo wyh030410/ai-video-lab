@@ -6,5 +6,5 @@
 - 妆容和配饰：淡妆，哑光玫瑰色唇，小金耳钉。
 - 服装：浅灰色修身罗纹针织衫（圆领长袖）、黑色高腰直筒裤、白球鞋。
 - 定位：自然耐看的韩式美女，比女2 更成熟、更像真人随手拍。
-- 参考图：`ref.jpg`（原图，Seedream 生成）、`face_front.jpg`、`face_45.jpg`、`face_side.jpg`、`sheet_body.jpg`（定妆照，MiniMax H3 图片模型生成）。
-- 说明：这是第一个用 MiniMax 出定妆照的角色，每张约 $0.045。
+- 参考图：`ref.jpg`（原图，Seedream 生成）、`face_front.jpg`、`face_45.jpg`、`face_side.jpg`、`sheet_body.jpg`（定妆照，Seedream 5.5 生成）。
+- 说明：定妆照先用 MiniMax H3 图片模型做过一版（每张约 $0.045，样片 005 用的是那版），2026-12-23 换成 Seedream 版，皮肤质感更像真人照片。
