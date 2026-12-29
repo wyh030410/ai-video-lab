@@ -1,0 +1,18 @@
+subject_definitions:
+<Subject 1> (S1) is the woman in <Picture 1> and <Picture 2>, about 27 years old, East Asian, with an oval face, almond eyes, defined brows, long glossy black hair in loose waves with a side part and no bangs, polished makeup with soft red lips, small gold hoop earrings and a thin gold necklace, a slim waist and a curvy hourglass figure with a full bust, wearing a fitted charcoal-black tailored blazer nipped at the waist over a white silk V-neck camisole and a matching high-waisted knee-length pencil skirt. She has a confident, brisk, friendly female voice with an American accent.
+
+summary:
+[reference generation] In a glass-walled meeting room, manager <Subject 1> promises a two-minute call and keeps adding one more thing while the daylight outside the window turns to sunset and then to night and coffee cups pile up on the table, in one continuous shot.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - her face, hair, red lips, earrings, necklace, figure, blazer and white camisole stay exactly the same as in <Picture 1> and <Picture 2>.
+
+detailed_description:
+The target video is photorealistic candid vertical smartphone footage filmed by a phone leaning against a water glass on a meeting table, at chest height, slightly tilted, as if a colleague is secretly recording. Real skin texture with visible pores, a few flyaway hairs, no beauty filter, slight phone grain. The room is a modern glass-walled meeting room with a long light wooden table and a large window behind her showing a city skyline, a tangled white charging cable at the table edge, no readable text on any screen or wall.
+[Shot 1] A static medium shot frames <Subject 1> from the chest up, sitting at the far side of the table, centered. At 00:00.000 bright morning sunlight fills the window; she closes a laptop, looks into the lens with an energetic smile and says, <d>[English] Okay, quick call. Two minutes.</d> At 00:03.000 the light outside the window shifts quickly to warm orange sunset, two paper coffee cups are now on the table beside her, and she raises one index finger and says, <d>[English] One more thing.</d> At 00:07.000 the window turns to night with city lights, the auto exposure jumps for a moment and then settles under the ceiling lights, four coffee cups now stand on the table, her blazer is the same but her posture is slightly tired; she raises her finger again, almost breaks into a laugh, presses her lips together and says, <d>[English] Last thing. I promise.</d> At 00:11.000 she looks around the room with a serious expression, then back at the lens and asks, <d>[English] Did anyone book this room for tomorrow?</d> She holds the look as the shot ends. Her lip sync is accurate and her lips stay closed when she is not speaking. Her face stays consistent, hands keep five natural fingers, the coffee cups are plain with no logo, and no subtitles, logos or readable text appear.
+
+overall_soundscape:
+Close room voice with slight echo, a laptop lid closing, quiet air conditioning, a chair creak, a tired sigh from someone off screen near the end.
+
+non_diegetic_music:
+N/A

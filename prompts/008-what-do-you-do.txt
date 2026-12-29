@@ -1,0 +1,20 @@
+subject_definitions:
+<Subject 1> (S1) is the man in <Picture 1> and <Picture 2>, about 28 years old, with short brown wavy hair, a short neat beard, green-grey eyes and a strong muscular build with broad shoulders and thick arms, wearing a fitted heather-grey t-shirt under an open dark-green short-sleeve overshirt and dark indigo jeans. He has a warm, confident male voice with an American accent.
+<Subject 2> (S2) is the woman in <Picture 3> and <Picture 4>, about 27 years old, East Asian, with an oval face, almond eyes, defined brows, long glossy black hair in loose waves with a side part and no bangs, polished makeup with soft red lips, small gold hoop earrings and a thin gold necklace, a slim waist and a curvy hourglass figure with a full bust, wearing a fitted charcoal-black tailored blazer nipped at the waist over a white silk V-neck camisole and a matching high-waisted knee-length pencil skirt. She has a calm, matter-of-fact female voice with an American accent.
+
+summary:
+[reference generation] On a business district sidewalk in daylight, street interviewer <Subject 1> asks office worker <Subject 2> what she does for work, and she answers with complete seriousness that she is in meetings where they schedule the next meeting, in one continuous handheld phone shot.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - his face, hair, beard, muscular build and clothes stay exactly the same as in <Picture 1> and <Picture 2>.
+<Subject 2> (appears in [Shot 1]): fully_preserved - her face, hair, red lips, earrings, necklace, figure, blazer, camisole and skirt stay exactly the same as in <Picture 3> and <Picture 4>.
+
+detailed_description:
+The target video is photorealistic candid vertical smartphone footage, handheld by a friend, tilted about three degrees and slightly cutting off the top of his head. Bright overcast daylight. Real skin texture with visible pores, a few flyaway hairs, no beauty filter, slight phone grain. The background is a business district sidewalk with glass office towers and a few pedestrians softly out of focus, no readable signs or logos.
+[Shot 1] A handheld medium shot frames both from the waist up: <Subject 1> on the left holding a black foam-top handheld microphone, <Subject 2> on the right holding a phone in one hand and a plain paper coffee cup in the other. At 00:00.000 he is already holding the microphone toward her and asks, <d>[English] What do you do for work?</d> At 00:01.500 the phone briefly loses focus, hunts for half a second, then locks back on their faces. At 00:03.000 she answers at once into the microphone without thinking, <d>[English] I'm in meetings.</d> At 00:05.000 he blinks, almost laughs, pulls the microphone back and asks, <d>[English] And what happens in the meetings?</d> At 00:08.000 he holds the microphone to her again and she says with complete seriousness, <d>[English] We schedule the next meeting.</d> At 00:11.000 her phone buzzes, she glances at the screen, nods at the lens, says, <d>[English] That's it now.</d> and walks out of frame to the right. He turns to the lens and shrugs with a grin as the shot ends. Only the person whose line it is moves their lips; lip sync is accurate. Faces stay consistent, hands keep five natural fingers, the microphone stays in his hand, and no subtitles, logos or readable text appear.
+
+overall_soundscape:
+Close microphone voices, light wind noise, a car passing, distant footsteps and city murmur, a phone vibration buzz.
+
+non_diegetic_music:
+N/A

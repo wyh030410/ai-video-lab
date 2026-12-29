@@ -1,0 +1,18 @@
+subject_definitions:
+<Subject 1> (S1) is the woman in <Picture 1> and <Picture 2>, about 26 years old, East Asian, with a soft oval face, bright almond eyes, straight natural brows, black hair pulled back into a neat low chignon bun with no bangs, polished makeup with classic red lips, a slim waist and a curvy hourglass figure with a full bust, wearing a generic fitted navy flight attendant uniform: a short-sleeved jacket with a notched collar nipped at the waist, a matching knee-length pencil skirt, a red silk neck scarf tied at the side and a small plain gold wing pin with no lettering. She has a calm, polite, very patient female voice with an American accent.
+
+summary:
+[reference generation] In an airplane aisle, flight attendant <Subject 1> leans toward a seated passenger who is filming her on a phone and politely, with a frozen professional smile, refuses again and again to open the window, then sighs and says she will ask the captain, in one continuous shot.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - her face, hair bun, red lips, figure, navy uniform, red scarf and gold wing pin stay exactly the same as in <Picture 1> and <Picture 2>.
+
+detailed_description:
+The target video is photorealistic candid vertical smartphone footage filmed by a seated passenger holding a phone at chest height and pointing it slightly upward, tilted about three degrees. Soft daylight comes from the oval cabin windows on the left, with white clouds visible outside. Real skin texture with visible pores, a few flyaway hairs, no beauty filter, slight phone grain. The background is a generic airliner cabin aisle with plain grey-blue seats and overhead bins, softly out of focus, a few passengers seen only from behind, no airline name, no logo, no readable signs.
+[Shot 1] A handheld medium close-up frames <Subject 1> from the waist up, standing in the aisle and leaning slightly toward the lens. At 00:00.000 the frame is still settling as if the phone was just raised, and she is already looking into the lens with a fixed professional smile and says, <d>[English] Sir, I can't open the window.</d> At 00:03.000 she listens, the smile does not move, she shakes her head gently and says, <d>[English] No. Not even a little.</d> At 00:06.000 she points with an open hand toward the window where clouds are passing and says slowly, <d>[English] We are at thirty-eight thousand feet.</d> From 00:09.000 she listens for a long moment, blinking, the smile slowly fading. At 00:11.500 she opens her mouth, pauses, glances away down the aisle, lets out a small sigh, then says flatly, <d>[English] I'll ask the captain.</d> At 00:13.500 she straightens up, turns and walks away up the aisle as the shot ends. Her lip sync is accurate and her lips stay closed when she is not speaking. Her face stays consistent, hands keep five natural fingers, the uniform and scarf do not change, and no subtitles, logos or readable text appear.
+
+overall_soundscape:
+Constant low airplane engine hum, close phone-microphone voice, a service cart rattling far behind, a seatbelt click, a soft sigh before the last line.
+
+non_diegetic_music:
+N/A

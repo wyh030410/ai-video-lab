@@ -6,6 +6,7 @@
 
 - [在做什么](#在做什么)
 - [整体流程](#整体流程)
+- [内容流程：找选题、写剧本、做视频](#内容流程找选题写剧本做视频)
 - [功能一览](#功能一览)
 - [文件夹说明](#文件夹说明)
 - [角色库](#角色库)
@@ -42,10 +43,21 @@
 | 缺点 | 画面太干净，不像手机拍的 | 原片和原声是别人的，公开发布有被下架的风险 |
 | 现状 | 3 条样片，最新一条全流程自动走通 | 3 条成片，人物换成功，分段接缝处有跳变 |
 
+## 内容流程：找选题、写剧本、做视频
+
+上面的流程管"怎么做出来"，这一块管"拍什么"，在 [`content/`](content/) 文件夹里：
+
+1. **找选题**：把近期有效的视频格式记进 [选题库](content/选题库.md)，写明结构、出处和适合的角色。
+2. **写剧本**：套 [剧本模板](content/剧本模板.md)，按秒写画面和台词，过一遍自查清单。剧本在 [`content/scripts/`](content/scripts/)。
+3. **做视频**：剧本改写成分镜提示词，生成、核对、加字幕、写复盘。
+
+目前有 3 条写好剧本和提示词、还没生成的视频：[006 靠窗的乘客](content/scripts/006-window-seat.md)（女6）、[007 两分钟的会](content/scripts/007-quick-call.md)（女5）、[008 你是做什么工作的](content/scripts/008-what-do-you-do.md)（男1、女5）。完整说明见 [content/README.md](content/README.md)。
+
 ## 功能一览
 
 | 功能 | 做什么 | 入口 | 状态 |
 |---|---|---|---|
+| **选题库和剧本** | 记录可套用的视频格式，用统一模板写剧本，再转成视频提示词 | [`content/`](content/) | 可用，3 条剧本待生成 |
 | **批量出候选面孔** | 同一个拍摄模板、只换外貌描述，一次出 3 到 4 个人供挑选 | [`make_candidates.py`](pipelines/make_candidates.py) | 可用 |
 | **出定妆照** | 以选定的原图为准，生成正脸、45 度、侧脸和全身三视图，保持同一张脸 | [`make_sheets.py`](pipelines/make_sheets.py) | 可用 |
 | **试跑不花钱** | 上面两个脚本加 `--dry-run`，只打印提示词，不调用接口 | 同上 | 可用 |
@@ -61,6 +73,7 @@
 
 ```
 ai-video-lab/
+├── content/        内容流程：选题库、剧本模板、写好的剧本
 ├── characters/     角色库：8 个角色，每人一个文件夹，有原图、三个角度的脸、全身三视图和文字设定
 ├── pipelines/      脚本：出候选图、出定妆照、生成剪映草稿
 ├── prompts/        路线一的视频提示词（MiniMax H3 格式）
@@ -70,7 +83,7 @@ ai-video-lab/
 └── docs/           选角对比图、刻意瑕疵清单
 ```
 
-每个文件夹里的 README 有更细的说明：[pipelines](pipelines/README.md)、[recast](recast/README.md)、[experiments](experiments/README.md)。
+每个文件夹里的 README 有更细的说明：[content](content/README.md)、[pipelines](pipelines/README.md)、[recast](recast/README.md)、[experiments](experiments/README.md)。
 
 ## 角色库
 
