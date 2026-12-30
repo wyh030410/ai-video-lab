@@ -51,6 +51,7 @@ Dark gritty noir city at night, heavy rain, wet asphalt with realistic reflectio
 | 000 | 免费动态测试：两张静态图加镜头推拉、雨、雾、闪电、合成雨声 | [视频](samples/000-free-motion-test.mp4)、[脚本](tools/animate.py) | $0（底图 $0.18） | 人物不会动，只适合做氛围镜头 |
 | 001 | 小巷走动：侦探走过来、看表、转头、走进巷子 | [视频](samples/001-alley-walk.mp4)、[提示词](prompts/001-alley-walk.txt) | 约 $0.80 | 已生成，动作按分镜出现 |
 | 002 | 《走错巷子》30 秒剧情片，3 场 | [剧本](scripts/002-wrong-alley.md) | 预计再花约 $1.60 | 剧本已写，第 1 场就是 001，后两场未生成 |
+| 003 | 《雪屋逃生》44 秒剧情片：木屋 → 冰窟 → 游戏室，三层空间越逃越安全，带台词 | [视频](samples/003-cabin-escape.mp4)、[分镜和说明](scripts/003-cabin-escape.md)、[提示词](prompts/003-cabin-escape/) | 约 $12（含重做；最终用到的约 $4） | 已完成，声音未逐句核对 |
 
 ## 复盘
 
